@@ -81,6 +81,12 @@ dependencies:
   json_annotation: 4.9.0 # JSON serialization
   collection: 1.19.1 # Additional collection types and utilities
 
+  # Game Engine
+  flame: ^1.18.0 # 2D game engine for Flutter
+  flame_audio: ^2.10.5 # Audio management for Flame games
+  flame_riverpod: ^5.3.0 # Riverpod integration for Flame
+  flame_forge2d: ^0.18.2 # 2D physics engine (optional)
+
 dev_dependencies:
   flutter_test:
     sdk: flutter
